@@ -1,0 +1,45 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "exodi.predictive-buffer",
+	"name": "Predictive Input Buffer",
+	"version": "v1.0.0",
+	"developer": "Exodi-dio",
+	"description": "Trajectory-based 1-16 tick press and release input buffer. Simulates the next moment to delay a click only when the delay actually avoids a spike.",
+	"links": {
+		"source": "https://github.com/Exodi-dio/predictive-input-buffer",
+		"homepage": "https://github.com/Exodi-dio/predictive-input-buffer"
+	},
+	"tags": [
+		"cheat",
+		"gameplay"
+	],
+	"settings": {
+		"enabled": {
+			"type": "bool",
+			"name": "Enable buffer",
+			"description": "Master switch.",
+			"default": true
+		},
+		"stage": {
+			"type": "int",
+			"name": "Buffer strength",
+			"description": "0 = 2 ticks (subtle), 1 = 4 ticks, 2 = 8 ticks, 3 = 16 normal / 8 wave (strong), 4 = OFF. A tick is 1/240 s, so 16 ticks is about 67 ms.",
+			"default": 3,
+			"min": 0,
+			"max": 4,
+			"control": "slider"
+		},
+		"show-hud": {
+			"type": "bool",
+			"name": "Show buffer HUD",
+			"description": "Corner readout of the current stage, flashing SAVED when the buffer rescues a click.",
+			"default": true
+		}
+	}
+}
